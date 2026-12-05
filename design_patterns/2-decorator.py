@@ -71,7 +71,7 @@ def main() -> None:
     )
     print(cup3.description(), cup3.cost())
 
-    # TODO: build CaramelDecorator(MilkDecorator(SugarDecorator(Coffee()))) and print it
+    # TODO: build CaramelDecorator(MilkDecorator(SugarDecorator(Coffee())))
 
 
 if __name__ == "__main__":
